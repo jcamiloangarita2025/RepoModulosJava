@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Ejemplo Formulario Servlet</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estilos/estilos.css">
+    </head>
+    <body>
+        <h1> Formulario Registro Financiero </h1>       
+        <form name="ingreso" action = "RecibeDatos" method = "get">          
+            <label for="fecha">  Fecha Realizacion </label>
+            <input type="text" id="fecha" name="fecha" value=""> <br><br> 
+            <label for="cantidad">  Cantidad Monetaria </label>
+            <input type="text" id="cantidad" name="cantidad" value=""> <br><br>
+            <label for="tipoRe">  Tipo Registro </label>
+            <input type="text" id="tipoRe" name="tipoRe" value=""> <br><br> 
+            <label for="categoria">  Categoria </label>
+            <input type="text" id="categoria" name="categoria" value=""> <br><br> 
+            <label for="responsable">  Responsable </label>
+            <input type="text" id="responsable" name="responsable" value=""> <br><br> 
+            <input type = "submit" value="Registrar">        
+        </form>   
+    </body>
+</html>
